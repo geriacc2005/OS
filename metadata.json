@@ -1,0 +1,7 @@
+{
+  "name": "TeaManager - Android",
+  "description": "Una plataforma integral para la gestión de pacientes con autismo, terapias, obras sociales y documentación con persistencia local.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
